@@ -13,3 +13,4 @@
 | SugarL | [@SugarL](https://github.com/SugarL) | iOS 开发 |
 | changantuanzi | [@changantuanzi](https://github.com/changantuanzi) | 贡献者 |
 | Adwan | [@AdwanHu](https://github.com/AdwanHu) | 贡献者 |
+| jikemiao | [@dingyuanyuan1100-bot](https://github.com/dingyuanyuan1100-bot) | 贡献者 |
