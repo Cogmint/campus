@@ -12,3 +12,4 @@
 | natoo | [@natoovO](https://github.com/natoovO) | 安卓开发 |
 | SugarL | [@SugarL](https://github.com/SugarL) | iOS 开发 |
 | changantuanzi | [@changantuanzi](https://github.com/changantuanzi) | 贡献者 |
+| Adwan | [@AdwanHu](https://github.com/AdwanHu) | 贡献者 |
